@@ -2,10 +2,10 @@
 
 ## 2026 Progress
 
-██████████████████████████████  99.3%
+██████████████████████████████  99.5%
 
-362 / 365 days
+363 / 365 days
 
-3 days remaining
+2 days remaining
 
 ![Progress Bar CI](https://github.com/fuscoyu/fuscoyu/workflows/Progress%20Bar%20CI/badge.svg)
